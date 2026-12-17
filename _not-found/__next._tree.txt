@@ -1,0 +1,4 @@
+:HL["/nova-estetica-taubate/_next/static/css/c8a58a0f64dd9f1e.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"4p-dRYS5MMsxDpj7jUdr1","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
