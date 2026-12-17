@@ -1,0 +1,1 @@
+Display / Body · Inter, Playfair Display · tokens em config-tailwind. Botões e cabeçalho em apps/web/src/app.

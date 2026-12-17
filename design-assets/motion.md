@@ -1,0 +1,1 @@
+Emil · entrada única e curta para guiar a leitura. Cena panorâmica central. A rolagem revela luz na lataria em uma segunda tomada. Controle de seleção imediato, transições de 220 ms, foco visível, sem captura de rolagem. Sem som.

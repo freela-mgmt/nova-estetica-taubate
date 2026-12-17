@@ -1,0 +1,3 @@
+https://www.spykercars.com/
+{'stage': 'Cena panorâmica central. A rolagem revela luz na lataria em uma segunda tomada.', 'source': 'Sequência do Preliator por rolagem e mudança de iluminação', 'measurement': 'reference/{1366,390}dom.json + states quando acessíveis. Dimensões em CSS px. Capturas parciais por banners, loaders ou contexto WebGL. Velocidades originais desconhecidas.', 'adaptation': 'Abertura, três motivos de contato, rotas. Sem loja, preços, jogo ou 3D. Fotografias ilustrativas em cover.', 'slots': [3354648, 6873088, 6872161], 'progress': 'scroll 0–85vh reversível', 'catalog': 'C', 'applied': 'C'}
+Movimento reduzido e economia de dados mantêm a primeira imagem. Composição editável em research/nova-estetica-taubate/motion. 

@@ -1,0 +1,27 @@
+{
+  "brand": "NOVA",
+  "sub": "Estética Automotiva",
+  "title": "NOVA",
+  "desc": "Limpeza automotiva no centro de Taubaté. Um olhar atento a cada superfície.",
+  "cta": "Pedir orçamento",
+  "section": "Por dentro e por fora",
+  "items": [
+    [
+      "Limpeza completa",
+      "Diga qual é o seu carro e pergunte o que está incluído na limpeza completa."
+    ],
+    [
+      "Áreas de atenção",
+      "Envie fotos dos pontos que pedem cuidado especial para orientar o orçamento."
+    ],
+    [
+      "Horários",
+      "Combine a entrada do veículo e confirme o prazo previsto para retirada."
+    ]
+  ],
+  "address": "R. São Gonçalo, 110 - Centro, Taubaté - SP, 12010-780",
+  "number": "5512981985901",
+  "name": "NOVA ESTÉTICA AUTOMOTIVA",
+  "slug": "nova-estetica-taubate",
+  "mode": "C"
+}
